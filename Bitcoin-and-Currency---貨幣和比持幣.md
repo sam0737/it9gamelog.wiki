@@ -1,4 +1,4 @@
-## Currency and Bitcoins / 貨幣和比持幣
+## Currency and Bitcoins 
 
 YouTube: TBD
 
