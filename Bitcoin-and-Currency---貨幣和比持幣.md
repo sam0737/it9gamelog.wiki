@@ -2,7 +2,7 @@
 
 YouTube: https://youtu.be/LI463y41wqY
 
-Facebook: https://www.facebook.com/it9gamelog/posts/1688676587833861
+Facebook: https://www.facebook.com/it9gamelog/posts/1688676581167195
 
 ## License and Credits / 授權和表彰
 
