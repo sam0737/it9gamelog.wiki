@@ -1,8 +1,8 @@
-## Currency and Bitcoins 
+## Video / 影片
 
 YouTube: TBD
 
-## License and Credits
+## License and Credits / 授權和表彰
 
 This video is not possible without the following free materials.
 Here comes the attributions list.
