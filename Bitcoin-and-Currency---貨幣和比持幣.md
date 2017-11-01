@@ -4,6 +4,18 @@ YouTube: https://youtu.be/LI463y41wqY
 
 Facebook: https://www.facebook.com/it9gamelog/posts/1688697734498413
 
+## Errata / 訂正 
+
+1. 誤植華**彌**街，應為華**爾**街。
+
+2. Reward is halved every 210000 blocks means roughly 4 years, not 4.5 years as spoken. 
+獎金每挖21萬個區塊減半是約每四年，不是所講的四年半。
+
+3. The hard fork of the Bitcoin cash is not purely due to "upgrade", but a conflict raised in the communities in resolving the Bitcoin short-coming hence that some decided to do hard fork. 
+Bitcoin Cash的Hard fork並不完全是升級，而是Bitcoin社群裏對Bitcoin的改進有分歧，而決定另起爐的hard fork。
+
+4. 難度**范**圍應為**範**圍
+
 ## License and Credits / 授權和表彰
 
 This video is not possible without the following free materials.
