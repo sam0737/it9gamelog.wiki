@@ -20,6 +20,8 @@ Nonce是6和7也會算出一個"0"開頭的雜湊值。
 
 6. At 4:01, the formula for the "sum to infinity of the geometric series" should be 1/(1-90%) instead of 1/(1-10%). The answer is correct though.<br>在4:01所示的「幾何數列無限項之和」，其方程式應為1/(1-90%)而不是1/(1-10%)，不過其答案倒是正確。
 
+7. 1 satoshi=0.00000001 BTC (10^-8) 億分之一個BTC。
+
 ## License and Credits / 授權和表彰
 
 This video is not possible without the following free materials.
