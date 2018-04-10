@@ -2,7 +2,7 @@
 
 YouTube: https://youtu.be/Ppn2fF4fkZg
 
-Facebook: https://www.facebook.com/it9gamelog/posts/1866515556716629
+Facebook: https://www.facebook.com/it9gamelog/posts/1866544506713734
 
 ## Errata / 訂正
 
