@@ -6,6 +6,10 @@ Facebook: https://www.facebook.com/it9gamelog/posts/1866544506713734
 
 ## Errata / 訂正
 
+* 在南部機場建成前，北部機場的原名應為洛司羅迪歐機場，不是特內里費機場。 Before Tenerife-South Airport were put into use, the Tenerife-North Airport was really called Los Rodeos Airport instead of Tenerife Airport.
+
+* "Anything that can possibly go wrong will go wrong" 大概並不是 Murphy 當時說的原文，而現在也沒有人記得原文是什麼的。畢竟摩菲定律並不是真的什麼定律，只要可以意會就夠了。 "Anything that can possibly go wrong will go wrong" is probably not what's originally said by Murphy on the scene, and no one really remember what was exactly said. After all this is not really a "law" per say, it's really up to the interpretation who find it useful.
+
 ## License and Credits / 授權和表彰
 
 Special Thanks to Nick T. Spark for licensing the experiment movie clips from his digital restoration film archive (PeriscopeFilm.com). As well as giving me a copy of his book "A History of Murphy's Law."
