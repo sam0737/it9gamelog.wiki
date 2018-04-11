@@ -10,6 +10,8 @@ Facebook: https://www.facebook.com/it9gamelog/posts/1866544506713734
 
 * "Anything that can possibly go wrong will go wrong" 大概並不是 Murphy 當時說的原文，而現在也沒有人記得原文是什麼的。畢竟摩菲定律並不是真的什麼定律，只要可以意會就夠了。 "Anything that can possibly go wrong will go wrong" is probably not what's originally said by Murphy on the scene, and no one really remember what was exactly said. After all this is not really a "law" per say, it's really up to the interpretation who find it useful.
 
+* 第一次測試可能就是Dr. Stapp上陣，不一定是黑猩猩，但也可能還有舊的儀器，所以並沒有很破費，當時的設定是怎樣已從查考。It might actually be Dr. Stapp being the subject when the strain gauge is put into use for the first time, not a chimpanzee. But the original telemetry sensors might still be there such that the experiment might not be a total write-off. No one really remember what exactly the setup was.
+
 ## License and Credits / 授權和表彰
 
 Special Thanks to Nick T. Spark for licensing the experiment movie clips from his digital restoration film archive (PeriscopeFilm.com). As well as giving me a copy of his book "A History of Murphy's Law."
