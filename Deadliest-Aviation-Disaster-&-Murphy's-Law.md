@@ -18,7 +18,7 @@ Facebook: https://www.facebook.com/it9gamelog/posts/1866544506713734
 
 ## License and Credits / 授權和表彰
 
-Special Thanks to Nick T. Spark for licensing the experiment movie clips from his digital restoration film archive (PeriscopeFilm.com). As well as giving me a copy of his book "A History of Murphy's Law."
+Special Thanks to Nick T. Spark for licensing the experiment movie clips from his digital restoration film archive (PeriscopeFilm.com). As well as giving me a copy of his book "A History of Murphy's Law." (https://www.amazon.com/History-Murphys-Law-Nick-Spark/dp/1411684699)
 
 * Maps, Satellite images and 3D Landscapes from Google Earth
 
