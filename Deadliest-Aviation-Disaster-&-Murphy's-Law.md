@@ -14,7 +14,7 @@ Facebook: https://www.facebook.com/it9gamelog/posts/1866544506713734
 
 * 第一次測試可能就是Dr. Stapp上陣，不一定是黑猩猩，但也可能還有舊的儀器，所以並沒有很破費，當時的設定是怎樣已從查考。It might actually be Dr. Stapp being the subject when the strain gauge is put into use for the first time, not a chimpanzee. But the original telemetry sensors might still be there such that the experiment might not be a total write-off. No one really remember what exactly the setup was.
 
-* KLM副機長喊的V1是指空速已達到原因預定的放棄起飛的判斷點，這個速度通常遠低於離地所需要的空速。The "V1" callout by the KLM's first officer means that the aircraft has reached the calculated airspeed which reject take-off decision shall be taken now or never. That airspeed is usually far below the airspeed needed for leaving ground.
+* KLM副機長喊的V1是指空速已達到原先預計算的放棄起飛判斷點，這個速度通常遠低於離地所需要的空速。The "V1" callout by the KLM's first officer means that the aircraft has reached the calculated airspeed which reject take-off decision shall be taken now or never. That airspeed is usually far below the airspeed needed for leaving ground.
 
 ## License and Credits / 授權和表彰
 
