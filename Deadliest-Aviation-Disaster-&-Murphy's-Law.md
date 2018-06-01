@@ -8,6 +8,8 @@ Facebook: https://www.facebook.com/it9gamelog/posts/1866544506713734
 
 * 在南部機場建成前，北部機場的原名應為洛司羅迪歐機場，不是特內里費機場。 Before Tenerife-South Airport were put into use, the Tenerife-North Airport was really called Los Rodeos Airport instead of Tenerife Airport.
 
+* Dr. Stapp是美國空官上校，也是飛行醫療官 (Flight Surgeon)。Flight Surgeon翻譯做外科醫生可以算是譯錯了。無論如何，他是有醫生資歷、也是位生物物理學博士。
+
 ## Notes / 備註
 
 * "Anything that can possibly go wrong will go wrong" 大概並不是 Murphy 當時說的原文，而現在也沒有人記得原文是什麼的。畢竟摩菲定律並不是真的什麼定律，只要可以意會就夠了。 "Anything that can possibly go wrong will go wrong" is probably not what's originally said by Murphy on the scene, and no one really remember what was exactly said. After all this is not really a "law" per say, it's really up to the interpretation who find it useful.
