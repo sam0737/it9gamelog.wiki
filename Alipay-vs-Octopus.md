@@ -4,7 +4,7 @@ Youtube: https://youtu.be/NbQP0hy5W68
 
 延伸閱讀: https://medium.com/p/3321993cf2a6
 
-Facebook: https://www.facebook.com/it9gamelog/posts/1922054927829358
+Facebook: https://www.facebook.com/it9gamelog/posts/1922063691161815
 
 Patreon: https://www.patreon.com/it9gamelog
 
