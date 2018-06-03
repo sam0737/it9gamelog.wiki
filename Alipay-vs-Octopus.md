@@ -12,6 +12,8 @@ Patreon: https://www.patreon.com/it9gamelog
 
 ## License and Credits / 授權和表彰
 
+All product names, logos, and brands are property of their respective owners. All company, product and service names used are for identification purposes only. 所有產品名、Logo、品牌的產權都是屬於相關的擁有人。在影片或文中提及的公司名、產品、服務名都是為了識別所用。
+
 NFC Protocol Stack
 https://upload.wikimedia.org/wikipedia/commons/3/33/NFC_Protocol_Stack.png
 
