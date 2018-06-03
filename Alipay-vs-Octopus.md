@@ -1,1 +1,69 @@
-Placeholder
+## Video / 影片
+
+Youtube: https://youtu.be/NbQP0hy5W68
+
+延伸閱讀: https://medium.com/p/3321993cf2a6
+
+Facebook: https://www.facebook.com/it9gamelog/posts/1922054927829358
+
+Patreon: https://www.patreon.com/it9gamelog
+
+## Errata / 訂正
+
+## License and Credits / 授權和表彰
+
+NFC Protocol Stack
+https://upload.wikimedia.org/wikipedia/commons/3/33/NFC_Protocol_Stack.png
+
+Sony FeLica
+https://www.sony.net/Products/felica/about/
+
+Fleet Activities Sasebo Install Fiber Optic Cables
+https://www.youtube.com/watch?v=3yxQo6O2pNE
+
+1998 iTV by HKT
+https://www.youtube.com/watch?v=K1TpSEnjDcI
+
+Apple Pay & Suica
+https://support.apple.com/zh-cn/HT207154
+
+Google Pay & Suica
+https://play.google.com/store/apps/details?id=com.google.android.apps.walletnfcrel&hl=ja_JP
+
+Singapore EZ-link
+https://www.youtube.com/watch?v=TQpne3bHL4o
+
+Beijing Subway QR Code Processor
+http://www.sohu.com/a/224363384_556566
+
+How European Pay
+https://www.youtube.com/watch?v=qThOKeZtbb8
+
+Ting Network Coverage
+https://www.youtube.com/watch?v=5kNOczNhPHQ
+
+Samsung Pay
+https://www.youtube.com/watch?v=mJrn5r0Xx7E
+
+If you know what I mean meme
+https://pixabay.com/en/actor-atkinson-bean-british-1295772/
+
+China Highway toll accepting Alipay
+http://henan.china.com/news/yw/11185132/20171219/25154782.html?tj
+
+Mong Kok
+https://www.youtube.com/watch?v=W0DEUk6U0X4
+
+Cantonese "Tea House" Restaurant
+http://sunny1948.blogspot.com/2015/06/tin-tin-seafood-harbour-8.html
+
+### Background Music
+
+Inner Journey by Audionautix is licensed under a Creative Commons Attribution license (https://creativecommons.org/licenses/by/4.0/)
+Artist: http://audionautix.com/
+
+Fenster's Explination by Kevin MacLeod is licensed under a Creative Commons Attribution license (https://creativecommons.org/licenses/by/4.0/)
+Source: http://incompetech.com/music/royalty-free/?keywords=Fenster%27s
+Artist: http://incompetech.com/
+
+Rainy_Day_Games by The Green Orbs
