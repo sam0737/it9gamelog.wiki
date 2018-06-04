@@ -10,6 +10,8 @@ Patreon: https://www.patreon.com/it9gamelog
 
 ## Errata / 訂正
 
+Chris Wong是香港中學文憑考試中，英文書信裏指定用的姓名。
+
 ## License and Credits / 授權和表彰
 
 All product names, logos, and brands are property of their respective owners. All company, product and service names used are for identification purposes only. 所有產品名、Logo、品牌的產權都是屬於相關的擁有人。在影片或文中提及的公司名、產品、服務名都是為了識別所用。
