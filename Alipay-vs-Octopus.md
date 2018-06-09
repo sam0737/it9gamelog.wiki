@@ -8,7 +8,9 @@ Facebook: https://www.facebook.com/it9gamelog/posts/1922063691161815
 
 Patreon: https://www.patreon.com/it9gamelog
 
-## Errata / 訂正
+## Errata, Trivia / 訂正, 瑣事
+
+交通卡跑的應該說成ISO/IEC 14443 Type A/B/F標準，而不是NFC。NFC其實是ISO/IEC 14443其下兩個電子儀器(如手機)的通訊協議，而不是機聯卡的標準。The transit card are actually implementing ISO/IEC 14443 Type A/B/F standards, not NFC. NFC is a protocol that dedicated for machine-to-machine communication, which is also based upon ISO/IEC 14443, but machine-to-card implementation shouldn't really be called NFC.
 
 Chris Wong是香港中學文憑考試中，英文書信裏指定用的姓名。
 
